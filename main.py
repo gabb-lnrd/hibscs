@@ -7,10 +7,10 @@ def create_artwork():
     <svg viewBox="0 0 800 800" width="100%">
         <defs>
             <radialGradient id="petal">
-                <stop offset="0%" stop-color="#F6B2C9"/>
-                <stop offset="65%" stop-color="#D94F83"/>
-                <stop offset="100%" stop-color="#762344"/>
-            </radialGradient>
+    <stop offset="0%" stop-color="#FFF0A6"/>
+    <stop offset="65%" stop-color="#F7B52B"/>
+    <stop offset="100%" stop-color="#C96B12"/>
+</radialGradient>
         </defs>
 
         <g transform="translate(400 400)">
