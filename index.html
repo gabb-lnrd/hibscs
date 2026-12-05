@@ -3,49 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>A Little Christmas Gift</title>
 
+    <link rel="stylesheet"
+          href="https://pyscript.net/releases/2026.7.3/core.css">
+
+    <script type="module"
+            src="https://pyscript.net/releases/2026.7.3/core.js"></script>
+
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
         body {
+            margin: 0;
             min-height: 100vh;
-            background:
-                radial-gradient(
-                    circle at center,
-                    #20202d 0%,
-                    #0b0d18 55%,
-                    #05060c 100%
-                );
-            overflow: hidden;
+            background: #090D18;
+            display: flex;
+            justify-content: center;
+            align-items: center;
         }
 
-        canvas {
-            display: block;
+        #artwork {
             width: 100%;
-            height: 100vh;
+            max-width: 800px;
         }
     </style>
 </head>
 
 <body>
-    <canvas id="flowerCanvas"></canvas>
+    <div id="artwork"></div>
 
-    <script>
-        const canvas = document.getElementById("flowerCanvas");
-        const ctx = canvas.getContext("2d");
-
-        function resizeCanvas() {
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
-        }
-
-        window.addEventListener("resize", resizeCanvas);
-        resizeCanvas();
-    </script>
+    <script type="py" src="./main.py"></script>
 </body>
 </html>
